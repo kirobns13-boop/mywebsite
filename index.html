@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday My Love</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&family=Sacramento&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #ffd6e8, #fff0f6);
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Floating hearts animation */
+    .heart {
+      position: fixed;
+      bottom: -50px;
+      font-size: 24px;
+      color: #ff4b5c;
+      animation: floatUp 6s infinite;
+      opacity: 0.7;
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-110vh) scale(1.6); opacity: 0; }
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+
+    .card {
+      background: #ffffffdd;
+      border-radius: 30px;
+      border: 8px solid #ffb6c1;
+      padding: 30px 25px;
+      max-width: 720px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      position: relative;
+      animation: fadeIn 1.5s ease;
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      color: #ff4b5c;
+      font-size: 2.8em;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px #ffe0eb;
+    }
+
+    .instruction {
+      margin: 15px 0;
+      color: #666;
+      font-size: 1.1em;
+    }
+
+    .heart-btn {
+      font-size: 3.5em;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+      margin: 15px 0;
+    }
+    .heart-btn:hover {
+      transform: scale(1.2) rotate(12deg);
+    }
+
+    .letter {
+      display: none;
+      margin-top: 20px;
+      font-size: 1.05em;
+      color: #333;
+      line-height: 1.7;
+      text-align: left;
+      background: #fffafc;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: inset 0 0 12px rgba(255,182,193,0.3);
+    }
+
+    .letter p { margin-bottom: 1em; }
+
+    .signature {
+      font-family: 'Sacramento', cursive;
+      font-size: 2em;
+      color: #ff4b5c;
+      margin-top: 25px;
+      text-align: center;
+    }
+
+    .chibis {
+      margin-top: 25px;
+      text-align: center;
+    }
+    .chibis img {
+      width: 80px;
+      margin: 8px;
+    }
+
+    /* Cute border corner chibis */
+    .corner {
+      position: absolute;
+      width: 90px;
+    }
+    .corner.top-left { top: -40px; left: -40px; }
+    .corner.top-right { top: -40px; right: -40px; }
+    .corner.bottom-left { bottom: -40px; left: -40px; }
+    .corner.bottom-right { bottom: -40px; right: -40px; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">
+      <!-- Cute border penguins -->
+      <img class="corner top-left" src="https://media.tenor.com/uDZa0ZLxkS4AAAAi/penguin-cute.gif" alt="penguin">
+      <img class="corner top-right" src="https://media.tenor.com/Jm6oUl7R9iEAAAAi/penguin-love.gif" alt="penguin">
+      <img class="corner bottom-left" src="https://media.tenor.com/yfwZIms8-7IAAAAi/cute-penguin.gif" alt="penguin">
+      <img class="corner bottom-right" src="https://media.tenor.com/xR4mLBjW0g0AAAAi/love-heart.gif" alt="penguin">
+
+      <h1>Happy Birthday My Love</h1>
+      <p class="instruction" id="instruction">Tap the heart to reveal your surprise 💕</p>
+      <div class="heart-btn" id="heart" onclick="openLetter()">❤️</div>
+
+      <div class="letter" id="letter">
+        <p>Happiest Birthday, baby. I’m so happy to finally celebrate your special day with me. Parang kelan lang noh? Nire-reject mo pa ako, you see me as a friend lang and wala nang more than it, pero look at us now, celebrating your birthday together and almost 1 month na tayo yeheeeey. Sobrang saya ko kasi you finally gave me the chance to love you.</p>
+        <p>Since grade 10 pa lang we've known each other na, crush na kita masyado para bang ginayuma mo ako, yet ayaw mo pa sakin that time WHAHAHAHHA. Pero look at us now who would’ve thought na tayo rin pala ang ending diba? I'm so happy na before you're just someone I like and admire without knowing if may chance ba ako, pero now girlfriend ko na. Wow naman talaga, it's unbelievable and so lucky ko at the same time. I never thought or imagine na magiging ganito tayo rn, pero grabe langga I'm so so happy rn kasi I'm finally with you na and ikaw na always ko kasama yehey.</p>
+        <p>I still remembered the day na pinayagan mo akong manligaw sayo, grabe diko inexpect yun and I'm so happy kasi finally nabigyan ako ng chance na ipakita sayo kung gaano talaga kita kamaha and gusto. And despite the struggles and difficulties we've been through we never gave up and still continue what we started. We just proved na no matter how hard the situation is basta magkasama tayo, kaya natin. All those times na magkasama tayo, going out, spending some time together and every memories we made is priceless.</p>
+        <p>Thank you, baby, for letting me show you how much I really love you. Thank you kasi you also love me. Thank you for staying with me through all the ups and downs. Sobrang thankful ako kasi hindi mo ako iniwan, andyan ka palagi, and you chose to stay with me.</p>
+        <p>I promise to give you everything, to love you to the fullest, and to give you the love and happiness you truly deserve. You're not alone anymore langga. I’m here with you always, through everything, through every moment, hanggang sa future natin. I will always be there for you, I will always choose to love you.</p>
+        <p>I can’t wait to have a future with you. A future where we build a better life together, ma-pursue ko yung culinary dreams ko at ikaw naman yung pagiging nurse mo. Magkaroon tayo ng stable income, a happy household na walang toxicity, at love na hinding hindi nag fa-fade. Pero wag muna natin i-worry lahat ng yan ha? Let’s focus muna sa present, on what we have right now.</p>
+        <p style="font-weight:bold;">Happy Birthday again, my love. Cheers to forever with you. Iloveyouuuuuuusomuch!!!</p>
+        
+        <div class="signature">— Your Baby 💕</div>
+
+        <div class="chibis">
+          <img src="https://media.tenor.com/uDZa0ZLxkS4AAAAi/penguin-cute.gif" alt="penguin">
+          <img src="https://media.tenor.com/Jm6oUl7R9iEAAAAi/penguin-love.gif" alt="penguin">
+          <img src="https://media.tenor.com/yfwZIms8-7IAAAAi/cute-penguin.gif" alt="penguin">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openLetter() {
+      document.getElementById('letter').style.display = 'block';
+      document.getElementById('heart').style.display = 'none';
+      document.getElementById('instruction').style.display = 'none';
+      // Open Spotify surprise
+      window.open("https://open.spotify.com/track/4rG3h1QwgjSSWz8EIjCFrm?si=9pBm5f9jQEqzJq1Af_IkHQ", "_blank");
+    }
+
+    // Create floating hearts
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.innerText = '❤️';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.fontSize = (20 + Math.random() * 20) + 'px';
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 6000);
+    }
+    setInterval(createHeart, 700);
+  </script>
+</body>
+</html>
